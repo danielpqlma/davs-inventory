@@ -36,6 +36,8 @@ export function LoginView({ onBackToCatalog }) {
         msg = 'Credenciales inválidas. Verifica tu correo y contraseña.';
       } else if (msg.includes('User already registered')) {
         msg = 'Este correo electrónico ya está registrado.';
+      } else if (msg.includes('Failed to fetch') || msg.includes('NetworkError')) {
+        msg = 'No se pudo conectar con el servidor. Verifica tu conexión a internet e inténtalo de nuevo.';
       }
       setError(msg);
     } finally {

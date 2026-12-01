@@ -6,5 +6,24 @@
     "directory": "./dist",
     "binding": "ASSETS",
     "not_found_handling": "single-page-application"
+  },
+  "triggers": {
+    "crons": ["0 12 * * *"]
+  },
+  "vars": {
+    "SUPABASE_URL": "https://fccyggmwheeucsjkzlrt.supabase.co",
+    "SUPABASE_PUBLISHABLE_KEY": "sb_publishable_1oTrc_SEupsgh5-QTuaZlQ_48N1E0-u"
+  },
+  "observability": {
+    "enabled": true,
+    "logs": {
+      "enabled": true,
+      "head_sampling_rate": 1
+    },
+    "traces": {
+      "enabled": true,
+      "head_sampling_rate": 0.1
+    }
   }
 }
+
